@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock | Paper | Scissors</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body>
+    <h1
+      class="m-10 p-4 font-bold bg-slate-500 text-white text-center text-[40px]"
+    >
+      Rock | Paper | Scissors
+    </h1>
+    <section id="gameZone">
+      <div class="flex gap-5 justify-center">
+        <img
+          class="hand"
+          src="./img/paper.svg"
+          alt="paper"
+          width="168"
+          height="173"
+        />
+        <img
+          class="hand"
+          src="./img/scissors.svg"
+          alt="scissors"
+          width="168"
+          height="173"
+        />
+        <img
+          class="hand"
+          src="./img/rock.svg"
+          alt="rock"
+          width="168"
+          height="173"
+        />
+      </div>
+    </section>
+    <section id="processZone" class="hidden">
+      <p
+        class="m-10 p-4 font-bold bg-slate-500 text-white text-center"
+        id="status"
+      ></p>
+      <div class="flex justify-center gap-10">
+        <img
+          id="player"
+          src="https://rock-paper-scissors-selfmade.netlify.app/img/oval.svg"
+          alt="player"
+          width="168"
+          height="173"
+        />
+        <button class="p-4 bg-red-500 text-white" id="refreshGame">
+          Refresh game
+        </button>
+        <img
+          id="ai"
+          src="https://rock-paper-scissors-selfmade.netlify.app/img/oval.svg"
+          alt="ai"
+          width="168"
+          height="173"
+        />
+      </div>
+    </section>
+
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
